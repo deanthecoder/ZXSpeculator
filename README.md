@@ -151,6 +151,10 @@ The executable is [here](Experiments/OneSmallStep/OneSmallStep.tap).
 ## Contribution and Improvements
 ZX Speculator is an ongoing project and contributions are welcome. Whether it's improving emulation accuracy, testing on different platforms, or enhancing existing features, your input is valuable (although I can't always promise a fast response, as this is a side project).
 
+## Support
+
+If you've enjoyed this project, you can [buy me a coffee](https://buymeacoffee.com/deanthecoder) and help fuel my next questionable programming decision. ☕
+
 ## Credits
 [Flux Capacitor icon](https://www.onlinewebfonts.com/icon) licensed by CC BY 4.0.
 
